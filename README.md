@@ -4,14 +4,21 @@
 
 Look through your photos, keep the good ones, make them look better and save a copy.
 
-Your photos stay on your computer. Flash never uploads them, and it never changes your originals.
+Your photos stay on your device. Flash never uploads them, and it never changes your originals.
 
-| | Download |
+| | Get Flash |
 |---|---|
+| **iPhone or iPad** | [**Open Flash**](https://snellrus.github.io/Flash---releases/) (nothing to download) |
 | **Windows 10 or 11** | [**Download Flash for Windows**](https://github.com/Snellrus/Flash---releases/releases/latest/download/Flash-Windows-setup.exe) |
 | **Mac** (macOS 13 or newer) | [**Download Flash for Mac**](https://github.com/Snellrus/Flash---releases/releases/download/mac/Flash-Mac.zip) |
 
-There is no iPhone or iPad download here yet.
+## Adding it to an iPhone or iPad
+
+1. Open [Flash](https://snellrus.github.io/Flash---releases/) in **Safari**.
+2. Tap the **Share** button, the square with an arrow pointing up. If you don't see it, tap **•••** first.
+3. Choose **Add to Home Screen**, then **Add**.
+
+Open Flash from your Home Screen from then on. It works like an app, even without internet, and updates itself. Your photos stay on the device: try it in airplane mode.
 
 ## Installing on Windows
 
