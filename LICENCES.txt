@@ -1,0 +1,17 @@
+Flash Photo Viewer uses these open-source parts. Thank you to everyone who made them.
+
+libmpv (video): LGPL 3.0 build. Program and source: https://github.com/zhongfly/mpv-winbuild
+  libmpv-2.dll is a separate file and can be replaced with your own build.
+  Based on mpv (https://github.com/mpv-player/mpv) and FFmpeg (https://ffmpeg.org).
+libheif and libde265 (iPhone and Fujifilm HEIF photos): LGPL 3.0. heif.dll and libde265.dll
+  are separate files and can be replaced with your own builds.
+  Source: https://github.com/strukturag/libheif and https://github.com/strukturag/libde265
+LibRaw (RAW photos): CDDL 1.0. Source: https://github.com/LibRaw/LibRaw
+Tauri (app window) and other Rust and JavaScript packages: MIT or Apache 2.0.
+Fonts: Geist and Geist Mono by Vercel, and the wordmark derived from Mr Dafoe by Jim Lyles:
+  SIL Open Font License 1.1.
+
+LGPL 3.0: https://www.gnu.org/licenses/lgpl-3.0.html
+GPL 3.0 (which it refers to): https://www.gnu.org/licenses/gpl-3.0.html
+CDDL 1.0: https://opensource.org/license/cddl-1-0
+OFL 1.1: https://openfontlicense.org
